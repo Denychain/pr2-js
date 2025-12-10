@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №2: setTimeout & setInterval</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Практична робота №2</h1>
+        <p>Студент: <strong>Володка Денис</strong> | Варіант: <strong>3</strong></p>
+
+        <section class="card">
+            <h2>1. Годинник (формат 00:00:00)</h2>
+            <div class="clock-display" id="clock-normal">Завантаження...</div>
+        </section>
+
+        <section class="card">
+            <h2>2. Прогресивний таймер (Варіант 3)</h2>
+            <p>Відображає секунди. Після 1 хв — хвилини, після 1 год — години.</p>
+            <div class="clock-display" id="clock-progressive">0 сек</div>
+        </section>
+
+        <section class="card">
+            <h2>3. Ефект друкарської машинки</h2>
+            <input type="text" id="typewriter-input" placeholder="Введіть текст або залиште пустим">
+            <div class="controls">
+                <button id="btn-type-timeout">Старт (через setTimeout)</button>
+                <button id="btn-type-interval">Старт (через setInterval)</button>
+            </div>
+            <div id="typewriter-output" class="output-text"></div>
+        </section>
+
+        <section class="card">
+            <h2>4. Гра "Ставка на число"</h2>
+            <p>Коефіцієнт від -5 до 5. Якщо <= 0 — програш.</p>
+            <label>
+                Ваша ставка (грн):
+                <input type="number" id="bet-amount" min="1" value="100">
+            </label>
+            <button id="btn-play">Зробити ставку</button>
+            <div id="bet-result" class="output-text"></div>
+        </section>
+    </div>
+</body>
+</html>
